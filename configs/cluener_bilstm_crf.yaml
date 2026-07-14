@@ -1,0 +1,17 @@
+seed: 42
+model:
+  type: bilstm_crf
+  embedding_dim: 128
+  hidden_dim: 256
+data:
+  train: datasets/processed/cluener/train.jsonl
+  dev: datasets/processed/cluener/dev.jsonl
+  max_length: 192
+training:
+  device: auto
+  batch_size: 32
+  learning_rate: 0.001
+  epochs: 20
+  gradient_accumulation: 1
+  mixed_precision: false
+  output_dir: experiments/cluener_bilstm_crf

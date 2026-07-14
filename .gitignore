@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+datasets/raw/
+datasets/processed/
+experiments/
+checkpoints/
+.cache/
+*.whl

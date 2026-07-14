@@ -1,0 +1,2 @@
+{"id":"d1","text":"阿里巴巴位于杭州。","entities":[{"start":0,"end":4,"text":"阿里巴巴","type":"公司"},{"start":6,"end":8,"text":"杭州","type":"地点"}],"triples":[{"subject":"阿里巴巴","predicate":"总部地点","object":"杭州","subject_span":[0,4],"object_span":[6,8]}]}
+{"id":"d2","text":"杜甫出生于河南。","entities":[{"start":0,"end":2,"text":"杜甫","type":"人物"},{"start":5,"end":7,"text":"河南","type":"地点"}],"triples":[{"subject":"杜甫","predicate":"出生地","object":"河南","subject_span":[0,2],"object_span":[5,7]}]}

@@ -1,0 +1,6 @@
+torch==2.7.1
+transformers==4.53.2
+PyYAML==6.0.2
+pytest==8.4.1
+tqdm==4.67.1
+safetensors==0.5.3

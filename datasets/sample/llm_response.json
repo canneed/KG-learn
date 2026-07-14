@@ -1,0 +1,9 @@
+[
+  {
+    "subject": "马云",
+    "predicate": "创始人",
+    "object": "阿里巴巴",
+    "subject_span": [0, 2],
+    "object_span": [5, 9]
+  }
+]

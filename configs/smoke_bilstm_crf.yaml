@@ -1,0 +1,17 @@
+seed: 42
+model:
+  type: bilstm_crf
+  embedding_dim: 32
+  hidden_dim: 64
+data:
+  train: datasets/sample/train.jsonl
+  dev: datasets/sample/dev.jsonl
+  max_length: 64
+training:
+  device: auto
+  batch_size: 2
+  learning_rate: 0.01
+  epochs: 8
+  gradient_accumulation: 1
+  mixed_precision: false
+  output_dir: experiments/smoke_bilstm_crf
